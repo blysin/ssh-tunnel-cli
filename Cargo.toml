@@ -1,0 +1,16 @@
+[package]
+name = "ssh-tunnel-cli"
+version = "0.1.0"
+edition = "2021"
+description = "A CLI tool for managing and batch-starting SSH tunnels (local port forwarding)"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+russh = "0.61.2"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1"
+async-trait = "0.1"

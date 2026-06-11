@@ -1,0 +1,29 @@
+[[tunnels]]
+name = "公司数据库"
+local_port = 3306
+ssh_host = "192.168.1.100"
+ssh_port = 22
+ssh_user = "root"
+ssh_password = "password123"
+remote_host = "127.0.0.1"
+remote_port = 3306
+
+[[tunnels]]
+name = "开发测试服务器"
+local_port = 8080
+ssh_host = "47.95.1.1"
+ssh_port = 2022
+ssh_user = "developer"
+ssh_password = "secure_password"
+remote_host = "10.0.0.5"
+remote_port = 80
+
+[[tunnels]]
+name = "Redis 缓存"
+local_port = 6379
+ssh_host = "192.168.1.100"
+ssh_port = 22
+ssh_user = "root"
+ssh_key_path = "/home/user/.ssh/id_rsa"
+remote_host = "127.0.0.1"
+remote_port = 6379
